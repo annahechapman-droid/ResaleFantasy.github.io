@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Ysabeau+SC:wght@1..1000&family=Ysabeau:ital,wght@0,1..1000;1,1..1000&display=swap');
+nav ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 0;
+margin: 20px;
+font-size: 20px;
+}
+nav ul li a {
+  text-decoration: none;
+  background: #91522b;
+  padding: 10px;
+  display: block;
+  color:#fff;
+  font-weight: bold;
+  border-radius: 20px 20px;
+  font-family: Ysabeau SC;
+}
+nav ul li a:hover {
+  background: #d8ad95;
+}
+
+
+header {
+  background-image: url(photos/cheader.jpg);
+  background-size: cover;
+  height: 200px;
+  background-position: center;
+    font-family: Ysabeau SC;
+}
+h1 {
+position: absolute;
+right: 700px;
+padding: 10px;
+font-size: 4rem;
+color: rgb(255, 255, 255);
+  font-family: Ysabeau SC;
+}
+
+img {
+  max-width: 80%;
+  padding: 20px
+ 
+}
+h2  {
+    font-family: Ysabeau SC;
+    padding: 30px;
+  margin-right: 200px;
+    background-color: #d8ad95;
+    color: #fff;
+     border-radius: 20px 20px;
+}
+
+p {
+  border-bottom: solid;
+  padding: 5px;
+  box-sizing: border-box;
+  width: 80%;           
+    padding: 20px;         
+    border: 5px solid #91522b; 
+      font-family: Ysabeau;
+    
+}
+
+main {
+  display: grid;
+  grid-template-columns: 3fr 3fr;
+  grid-template-areas: "pfp info info"
+  
+}
+div {
+    display: flex;
+    padding: 20px;
+   
+}
+div img {
+  max-width: 20%;
+}
+section:nth-of-type(1) {
+  grid-area: pfp;
+}
+section:nth-of-type(2) {
+  grid-area: info;
+}
+section:nth-of-type(3) {
+  grid-area: buys;
+}
+section:nth-of-type(4) {
+  grid-area: vends;
+
+}

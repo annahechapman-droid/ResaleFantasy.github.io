@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Ysabeau+SC:wght@1..1000&family=Ysabeau:ital,wght@0,1..1000;1,1..1000&display=swap');
+* {
+  box-sizing: border-box;
+}
+
+header {
+  background-image: url(photos/cheader.jpg);
+  background-size: cover;
+  height: 200px;
+  background-position: center;
+}
+h1 {
+position: absolute;
+right: 700px;
+padding: 10px;
+font-family: "Ribeye";
+font-size: 4rem;
+color: rgb(255, 255, 255);
+  font-family: Ysabeau SC;
+}
+nav ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-evenly;
+margin: 20px;
+font-size: 20px;
+}
+nav ul li a {
+  text-decoration: none;
+  background: #91522b;
+  padding: 10px;
+  display: block;
+  color:#fff;
+  font-weight: bold;
+  border-radius: 20px 20px;
+    font-family: Ysabeau SC;
+}
+nav ul li a:hover {
+  background: #d8ad95;
+}
+
+main {
+  padding: 15px;
+   display: flex;
+section,
+    aside {
+      flex: 1 1 50%;}
+}
+
+h2 {
+    padding: 10px;
+    margin-left: 35px;
+    background-color: #91522b;
+    color: #fff;
+     border-radius: 20px 20px;
+     max-width: 90%;
+       font-family: Ysabeau SC;
+}
+
+form {
+  max-width: 100%;
+  background:  #d8ad95;
+  padding: 10px;
+  margin: 20px;
+  border-radius: 5px;
+    font-family: Ysabeau SC;
+}
+ 
+input[type="text"],
+select,
+textarea,
+input[type="email"],
+label {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  display: block;
+  border: 1px solid #fff;
+  border-radius: 4px;
+}
+
+label {
+  border: none;
+  font-size: 1.1rem;
+}
+
+input[type="submit"]{
+  width: 100%;
+  background: #91522b;
+  color: #fff;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 20px 20px;
+    font-family: Ysabeau SC;
+   
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background: #92654d;
+    }
+
+input[type="email"]:focus:required {
+  background: #c89690;
+}
+
+
+
+p {
+    margin-left: 50px;
+    margin-right: 50px;
+      font-family: Ysabeau;
+}
+h3 {
+    padding: 5px;
+    margin-left: 35px;
+    margin-top: 20px;
+    background-color: #91522b;
+    color: #fff;
+     border-radius: 10px 10px;
+     max-width: 90%;
+       font-family: Ysabeau SC;
+}
